@@ -100,6 +100,7 @@ class MyFlightServer(flight.FlightServerBase):
         print("---------------------------------------------------------------------")
 
 class HTTPRequestHandler(BaseHTTPRequestHandler):
+    protocol_version = "HTTP/1.1"
     data = {"numberOfTableRowsInBatch": None, "numberOfBatches": None, "tables": []}
 
     def log_message(self, format, *args):
